@@ -39,8 +39,7 @@ asleep when the plugin checks, so it does nothing.
 
 ## Install
 
-OpenMediaVault 8 has no Upload button for plugins, so until the plugin
-is in omv-extras it is installed from a shell on the NAS.
+Until the plugin is in omv-extras, install it from a shell on the NAS.
 
 1. Log in to the NAS as root, over SSH or at its console.
 2. Download the package and install it:
