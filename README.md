@@ -39,11 +39,22 @@ asleep when the plugin checks, so it does nothing.
 
 ## Install
 
-1. Download `openmediavault-spindown_<version>_all.deb` from the
-   [latest release](https://github.com/nader-eloshaiker/omv-spindown-plugin/releases/latest).
-2. In the OMV web interface open **System › Plugins**, click **Upload**,
-   choose the file, then select the plugin and click **Install**.
-3. Open **Storage › Spin down**. It lists your hard disks.
+OpenMediaVault 8 has no Upload button for plugins, so until the plugin
+is in omv-extras it is installed from a shell on the NAS.
+
+1. Log in to the NAS as root, over SSH or at its console.
+2. Download the package and install it:
+
+   ```sh
+   wget https://github.com/nader-eloshaiker/omv-spindown-plugin/releases/download/v8.0.0/openmediavault-spindown_8.0.0_all.deb
+   apt install ./openmediavault-spindown_8.0.0_all.deb
+   ```
+
+   For a newer release, copy the link of its `.deb` from the
+   [latest release](https://github.com/nader-eloshaiker/omv-spindown-plugin/releases/latest)
+   instead. Updates install the same way.
+3. Reload the OMV web interface in your browser, then open
+   **Storage › Spin down**. It lists your hard disks.
 4. Select a disk, click **Edit**, choose **Put to sleep after** (for
    example *10 minutes*) and click **Save**. Do the same for each disk.
 5. Click **Apply** in the yellow bar at the top.
