@@ -42,16 +42,28 @@ tools/upstream-release.sh v8.0.N
 ```
 
 The script builds a local branch `omv-extras/v8.0.N`. It starts from the
-fork's `main`, makes every file match the tag, and leaves out the
-fork-only files (listed at the top of the script): the contributing
-guide, security policy, code of conduct, issue and pull request
-templates, `CODEOWNERS`, Dependabot, this file and the script itself.
-The plugins in the omv-extras organisation carry only a README, so
-these stay here. The result is one commit, `openmediavault-spindown 8.0.N`,
-with the changelog entry as its message. The script never pushes.
+fork's `main` and makes the paths in `TO_FORK` (at the top of the script)
+match the tag: `debian/`, `srv/`, `usr/`, `images/`, `README.md`,
+`LICENSE`, `.gitignore` and `.gitattributes`. Nothing else goes to the
+fork. The plugins in the omv-extras organisation carry only the package
+and a README; the website, agent docs, tools, tests, CI and the
+contributing files stay here. A new top-level file or folder stays here
+too, until it is added to `TO_FORK`.
 
-It stops if the fork has commits that this repository does not have
-yet, so that a release never undoes work done on the fork.
+The result is one commit, `openmediavault-spindown 8.0.N`, with the
+changelog entry as its message. The script never pushes. It stops, and
+keeps nothing, when:
+
+- the fork has commits that this repository does not have yet, so that a
+  release never undoes work done on the fork;
+- a path in `TO_FORK` is missing from the tag (a typo, or a folder that
+  was renamed);
+- anything outside `TO_FORK` would be added or changed on the fork.
+
+Files outside `TO_FORK` that our own commits once put on the fork come
+off it with the next release. Files the fork's maintainer added there
+stay. `tests/test_upstream_release.py` covers all of this against
+throwaway repositories, and runs in CI.
 
 Then:
 
@@ -60,9 +72,9 @@ Then:
    `main`. The script prints both commands.
 3. Once it is merged, delete the branch.
 
-Shared files, such as `README.md` and `AGENTS.md`, go to the fork as they
-are. Keep them correct in both places: link to files in this repository
-with full URLs rather than relative paths.
+`README.md` goes to the fork as it is. Keep it correct in both places:
+images from `images/`, and links to other files in this repository as
+full URLs rather than relative paths.
 
 ## Changes made on the fork
 
