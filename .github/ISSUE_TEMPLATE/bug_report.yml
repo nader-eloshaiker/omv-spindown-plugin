@@ -19,7 +19,7 @@ body:
     id: versions
     attributes:
       label: Plugin, OMV and kernel versions
-      placeholder: "openmediavault-spindown 8.0.0, OMV 8.5, 6.17.2-1-pve"
+      placeholder: "openmediavault-spindown 8.0.1, OMV 8.5, 6.17.2-1-pve"
     validations:
       required: true
   - type: textarea

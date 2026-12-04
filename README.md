@@ -45,8 +45,8 @@ Until the plugin is in omv-extras, install it from a shell on the NAS.
 2. Download the package and install it:
 
    ```sh
-   wget https://github.com/nader-eloshaiker/omv-spindown-plugin/releases/download/v8.0.0/openmediavault-spindown_8.0.0_all.deb
-   apt install ./openmediavault-spindown_8.0.0_all.deb
+   wget https://github.com/nader-eloshaiker/omv-spindown-plugin/releases/download/v8.0.1/openmediavault-spindown_8.0.1_all.deb
+   apt install ./openmediavault-spindown_8.0.1_all.deb
    ```
 
    For a newer release, copy the link of its `.deb` from the

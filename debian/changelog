@@ -1,3 +1,11 @@
+openmediavault-spindown (8.0.1) stable; urgency=low
+
+  * Removing the plugin now stops spindownd and turns it off. Before, it
+    kept running until the next reboot after an apt remove.
+  * Translations for the Spin down page, from the omv-extras fork.
+
+ -- Nader Eloshaiker <1904325+nader-eloshaiker@users.noreply.github.com>  Fri, 04 Dec 2026 12:00:00 +1100
+
 openmediavault-spindown (8.0.0) stable; urgency=low
 
   * First release: spin down idle hard disks that ignore the standby
