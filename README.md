@@ -92,6 +92,10 @@ reads or writes.
 
 ## Build from source
 
+The code, tests and build tools are in the
+[development repository](https://github.com/nader-eloshaiker/omv-spindown-plugin).
+From a clone of it:
+
 ```sh
 make test          # unit tests
 make docker-deb    # build the .deb in Docker (any OS); lands in dist/
