@@ -7,7 +7,8 @@ fork. This file stays in this repository; it is never sent to the fork.
 
 | Repository | Role |
 |-|-|
-| `nader-eloshaiker/omv-spindown-plugin` (`origin`) | The source. All development happens here: README, website, issues, GitHub releases. |
+| `nader-eloshaiker/omv-spindown-plugin` (`origin`) | The source. All development happens here: README, issues, GitHub releases. |
+| `nader-eloshaiker/omv-spindown-site` | The website, https://nader-eloshaiker.github.io/omv-spindown-site/. Never sent to the fork. |
 | `OpenMediaVault-Plugin-Developers/openmediavault-spindown` (`upstream`) | The omv-extras fork, maintained by Aaron Murray (`ryecoaaron`). omv-extras builds its package from here. We have read access only. |
 
 The fork receives one pull request per release, not one per change, so

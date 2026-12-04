@@ -1,3 +1,11 @@
+openmediavault-spindown (8.0.2) stable; urgency=low
+
+  * The project website moved to
+    https://nader-eloshaiker.github.io/omv-spindown-site/ (Homepage).
+  * The README installs from omv-extras.
+
+ -- Nader Eloshaiker <1904325+nader-eloshaiker@users.noreply.github.com>  Sat, 05 Dec 2026 12:00:00 +1100
+
 openmediavault-spindown (8.0.1) stable; urgency=low
 
   * Removing the plugin now stops spindownd and turns it off. Before, it

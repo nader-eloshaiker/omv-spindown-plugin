@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Project website
-    url: https://nader-eloshaiker.github.io/omv-spindown-plugin/
+    url: https://nader-eloshaiker.github.io/omv-spindown-site/
     about: What the plugin does, how to install it and common questions.
   - name: Problems in openmediavault itself
     url: https://github.com/openmediavault/openmediavault/issues
